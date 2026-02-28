@@ -1,570 +1,613 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kavisha Rashmika Kalhara — Computer Engineering Portfolio</title>
-  <meta name="description" content="Computer Engineering undergraduate at University of Peradeniya specializing in robotics, embedded systems, computer vision, and innovative technology solutions." />
-  <meta name="author" content="Kavisha Rashmika Kalhara" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kavisha Rashmika Kalhara — Computer Engineering Portfolio</title>
+    <meta name="description"
+        content="Computer Engineering undergraduate at University of Peradeniya specializing in robotics, embedded systems, computer vision, and innovative technology solutions." />
+    <meta name="author" content="Kavisha Rashmika Kalhara" />
 
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <!-- EmailJS SDK -->
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Modular CSS — one file per section -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/loading.css" />
+    <link rel="stylesheet" href="css/particles.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/stats.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/education.css" />
+    <link rel="stylesheet" href="css/skills.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 </head>
+
 <body>
 
-  <!-- Loading Screen -->
-  <div class="loading-screen" id="loadingScreen">
-    <div class="loader-ring"></div>
-  </div>
-
-  <!-- Particles -->
-  <div id="particles-canvas"></div>
-
-  <!-- ==================== NAVIGATION ==================== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-inner">
-      <div class="logo">KRK</div>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <div class="nav-right">
-        <button class="theme-btn" id="themeToggle" aria-label="Toggle light/dark theme">
-          <i class="fas fa-moon" id="themeIcon"></i>
-        </button>
-        <button class="hamburger" id="hamburger" aria-label="Open menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-ring"></div>
     </div>
-  </nav>
 
-  <!-- Mobile Drawer -->
-  <div class="drawer-overlay" id="drawerOverlay"></div>
-  <div class="mobile-drawer" id="mobileDrawer">
-    <ul>
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
+    <!-- Particles -->
+    <div id="particles-canvas"></div>
 
-  <!-- ==================== HERO ==================== -->
-  <section id="home" class="hero">
-    <div class="hero-glow"></div>
-    <div class="hero-content">
-      <span class="hero-badge">🎓 University of Peradeniya</span>
-      <h1 class="hero-name">Kavisha Rashmika Kalhara</h1>
-      <div class="typing-wrapper">
-        <p class="typed-line">
-          <span id="typedText"></span><span class="cursor-blink"></span>
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="logo">KRK</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button class="theme-btn" id="themeToggle" aria-label="Toggle light/dark theme">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <span class="hero-badge">🎓 University of Peradeniya</span>
+            <h1 class="hero-name">Kavisha Rashmika Kalhara</h1>
+            <div class="typing-wrapper">
+                <p class="typed-line">
+                    <span id="typedText"></span><span class="cursor-blink"></span>
+                </p>
+            </div>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                <a href="#" class="btn btn-glass" id="downloadResume">📄 Download Resume</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS ==================== -->
+    <div class="stats-bar">
+        <div class="stat-card">
+            <div class="stat-number" data-target="8">0</div>
+            <div class="stat-label">Major Projects</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number" data-target="6">0</div>
+            <div class="stat-label">Programming Languages</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number" data-target="1">0</div>
+            <div class="stat-label">Year at UoP</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number" data-target="1">0</div>
+            <div class="stat-label">Conference Exhibit</div>
+        </div>
+    </div>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="section reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    Hello! I'm <strong>Korale Hewage Kavisha Rashmika Kalhara</strong>, a first-year
+                    <strong>Computer Engineering</strong> undergraduate at the <strong>University of
+                        Peradeniya</strong>.
+                    I am passionate about electronics, robotics, programming, and computer engineering, and I enjoy
+                    building projects that combine creativity, technology, and problem-solving.
+                </p>
+                <p>
+                    During my academic journey, I've worked on diverse projects ranging from
+                    <strong>robotics and computer vision</strong> to <strong>low-level programming and 3D graphics
+                        engines</strong>.
+                    I was part of <strong>Team Blackbot</strong> (Line Following Robot), <strong>Team Neurobot</strong>
+                    (Autonomous Robot with Computer Vision), and contributed to building a <strong>3D graphics engine in
+                        C</strong>
+                    and a <strong>CLI in ARM Assembly</strong>.
+                </p>
+                <p>
+                    I also had the honor of representing the <strong>University of Peradeniya at Techno 2025</strong>
+                    in BMICH with an <strong>Apollo Guidance Computer exhibit</strong>, showcasing innovative
+                    historical and technical knowledge.
+                </p>
+                <p>
+                    I'm proficient in <strong>Python, C, ARM Assembly, Arduino, Linux, and Git</strong>, with hands-on
+                    experience in robotics simulation, embedded systems, and computer vision. I continuously strive to
+                    learn new technologies and improve my problem-solving capabilities.
+                </p>
+                <div class="about-tags">
+                    <span class="about-tag">Python</span>
+                    <span class="about-tag">C</span>
+                    <span class="about-tag">ARM Assembly</span>
+                    <span class="about-tag">Arduino</span>
+                    <span class="about-tag">Robotics</span>
+                    <span class="about-tag">Computer Vision</span>
+                    <span class="about-tag">Embedded Systems</span>
+                    <span class="about-tag">Linux</span>
+                    <span class="about-tag">Git</span>
+                    <span class="about-tag">3D Graphics</span>
+                    <span class="about-tag">Circuit Design</span>
+                    <span class="about-tag">Webots Simulation</span>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="about-avatar">🎓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education" class="section reveal">
+        <h2 class="section-title">Education &amp; Timeline</h2>
+        <p class="section-subtitle">My academic journey and key milestones at the University of Peradeniya</p>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">2024 – Present</div>
+                    <h3>B.Sc. Engineering — Computer Engineering</h3>
+                    <p>University of Peradeniya, Sri Lanka. Started as General Engineering (2024), specialised in
+                        Computer Engineering from Year 2. Focusing on Robotics, Embedded Systems &amp; Software
+                        Engineering.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">Year 1 – Semester 1 (2024)</div>
+                    <h3>General Engineering Program</h3>
+                    <p>Completed first semester covering fundamental courses across all engineering disciplines before
+                        specialisation.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">Semester 1 – 2024</div>
+                    <h3>Line Following Robot — Team Blackbot</h3>
+                    <p>EE1010 Module: Developed autonomous robot with Arduino, sensors, and circuit design.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">Semester 1 – 2024</div>
+                    <h3>Pygame Zero Maze Game</h3>
+                    <p>CO1010 Module: Created interactive maze game with Python, exploring game logic and user
+                        interaction.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">Semester 1 – 2024</div>
+                    <h3>Autonomous Robot — Team Neurobot</h3>
+                    <p>Computer-vision-based robot in Webots for obstacle detection and autonomous navigation.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">After Semester 1 Exams</div>
+                    <h3>Selected to Computer Engineering</h3>
+                    <p>Successfully selected to specialise in Computer Engineering based on first semester results.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">Semester 2 – 2025</div>
+                    <h3>3D Graphics Engine in C</h3>
+                    <p>CO1020 Module: Built from scratch with custom canvas, 3D math library, projection pipeline,
+                        lighting &amp; animations.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">Semester 2 – 2025</div>
+                    <h3>CLI in ARM Assembly</h3>
+                    <p>CO1020 Module: Command-line interface development using ARM Assembly for low-level programming
+                        experience.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">Semester 2 – 2025</div>
+                    <h3>ENGEX — Engineering Exhibition</h3>
+                    <p>Participated in ENGEX at the end of Semester 2, showcasing engineering projects and innovations.
+                    </p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <div class="timeline-date">2025</div>
+                    <h3>Techno 2025 — BMICH</h3>
+                    <p>Represented University of Peradeniya with Apollo Guidance Computer exhibit.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="section reveal">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3 class="skill-category-title">💻 Programming Languages</h3>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Python</span><span>90%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>C</span><span>85%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>ARM Assembly</span><span>75%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="75"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Arduino (C/C++)</span><span>88%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="88"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3 class="skill-category-title">🤖 Robotics &amp; Embedded</h3>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Robotics</span><span>85%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Embedded Systems</span><span>80%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Circuit Design</span><span>82%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="82"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Sensor Integration</span><span>88%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="88"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3 class="skill-category-title">🔧 Tools &amp; Platforms</h3>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Linux</span><span>85%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Git &amp; GitHub</span><span>87%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="87"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Webots Simulation</span><span>80%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-header"><span>Computer Vision</span><span>75%</span></div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="75"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="section reveal">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A selection of work from university modules and personal exploration</p>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?w=800"
+                        alt="Blackbot Line Following Robot" loading="lazy" />
+                    <div class="project-overlay">🔌 Featured Project</div>
+                </div>
+                <div class="project-body">
+                    <h3>🤖 Blackbot — Line Following Robot</h3>
+                    <p>Developed as part of Team Blackbot for EE1010 module. Autonomous robot using Arduino, IR sensors,
+                        and motor control for precise line tracking.</p>
+                    <div class="project-tags">
+                        <span class="ptag">Arduino</span><span class="ptag">C/C++</span><span class="ptag">IR
+                            Sensors</span><span class="ptag">Robotics</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">🔗 GitHub</a>
+                        <a href="#" class="project-action">📄 Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800"
+                        alt="Neurobot Autonomous Robot" loading="lazy" />
+                    <div class="project-overlay">🔌 Featured Project</div>
+                </div>
+                <div class="project-body">
+                    <h3>🧠 Neurobot — Autonomous Robot</h3>
+                    <p>Team Neurobot project: Autonomous robot with computer vision in Webots simulation for obstacle
+                        detection and autonomous navigation.</p>
+                    <div class="project-tags">
+                        <span class="ptag">Webots</span><span class="ptag">Computer Vision</span><span
+                            class="ptag">Python</span><span class="ptag">Autonomous Nav</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">🔗 GitHub</a>
+                        <a href="#" class="project-action">📄 Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800"
+                        alt="3D Graphics Engine" loading="lazy" />
+                    <div class="project-overlay">🔌 Featured Project</div>
+                </div>
+                <div class="project-body">
+                    <h3>🎮 3D Graphics Engine in C</h3>
+                    <p>CO1020 Module: Built a lightweight 3D graphics engine from scratch — custom canvas, 3D math
+                        library, projection pipeline, lighting, and animations.</p>
+                    <div class="project-tags">
+                        <span class="ptag">C</span><span class="ptag">3D Graphics</span><span class="ptag">Math
+                            Library</span><span class="ptag">Lighting</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">🔗 GitHub</a>
+                        <a href="#" class="project-action">📄 Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=800" alt="ARM Assembly CLI"
+                        loading="lazy" />
+                    <div class="project-overlay">🔌 Featured Project</div>
+                </div>
+                <div class="project-body">
+                    <h3>⚙️ CLI in ARM Assembly</h3>
+                    <p>CO1020 Module: Developed a command-line interface using ARM Assembly. Low-level programming,
+                        memory management, and computer architecture.</p>
+                    <div class="project-tags">
+                        <span class="ptag">ARM Assembly</span><span class="ptag">CLI</span><span
+                            class="ptag">Low-Level</span><span class="ptag">Architecture</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">🔗 GitHub</a>
+                        <a href="#" class="project-action">📄 Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800" alt="Pygame Maze Game"
+                        loading="lazy" />
+                    <div class="project-overlay">View Project</div>
+                </div>
+                <div class="project-body">
+                    <h3>🎯 Pygame Zero Maze Game</h3>
+                    <p>CO1010 Module: Interactive maze game using Pygame Zero — game logic, user interaction, sprite
+                        management, and Python game development.</p>
+                    <div class="project-tags">
+                        <span class="ptag">Python</span><span class="ptag">Pygame Zero</span><span class="ptag">Game
+                            Dev</span><span class="ptag">Logic</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">🔗 GitHub</a>
+                        <a href="#" class="project-action">📄 Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800"
+                        alt="Apollo Guidance Computer" loading="lazy" />
+                    <div class="project-overlay">View Exhibit</div>
+                </div>
+                <div class="project-body">
+                    <h3>🚀 Apollo Guidance Computer Exhibit</h3>
+                    <p>Represented University of Peradeniya at Techno 2025, BMICH. Showcased historical and technical
+                        knowledge of the Apollo Guidance Computer.</p>
+                    <div class="project-tags">
+                        <span class="ptag">Exhibition</span><span class="ptag">History</span><span
+                            class="ptag">Computing</span><span class="ptag">Presentation</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">📸 Gallery</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800"
+                        alt="Circuit Design Projects" loading="lazy" />
+                    <div class="project-overlay">View Projects</div>
+                </div>
+                <div class="project-body">
+                    <h3>⚡ Electronic Circuit Design</h3>
+                    <p>Various circuit design projects including sensor interfaces, motor drivers, power supplies, and
+                        control systems for robotics applications.</p>
+                    <div class="project-tags">
+                        <span class="ptag">Circuit Design</span><span class="ptag">PCB</span><span
+                            class="ptag">Electronics</span><span class="ptag">Testing</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">📄 Portfolio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800"
+                        alt="Python Automation" loading="lazy" />
+                    <div class="project-overlay">View Projects</div>
+                </div>
+                <div class="project-body">
+                    <h3>🐍 Python Automation &amp; Tools</h3>
+                    <p>Collection of automation scripts and utilities for data processing, system administration, and
+                        project management.</p>
+                    <div class="project-tags">
+                        <span class="ptag">Python</span><span class="ptag">Automation</span><span
+                            class="ptag">Scripts</span><span class="ptag">Tools</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="project-action">🔗 GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section reveal">
+        <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
+        <p class="contact-intro">
+            I'm always excited to connect with fellow students, mentors, researchers, and teams who share a passion
+            for robotics, embedded systems, computer vision, and technology. Whether it's a project collaboration,
+            research opportunity, internship, or just exchanging ideas — feel free to reach out!
         </p>
-      </div>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">View My Projects</a>
-        <a href="#" class="btn btn-glass" id="downloadResume">📄 Download Resume</a>
-        <a href="#contact" class="btn btn-outline">Get In Touch</a>
-      </div>
-    </div>
-  </section>
 
-  <!-- ==================== STATS ==================== -->
-  <div class="stats-bar">
-    <div class="stat-card">
-      <div class="stat-number" data-target="8">0</div>
-      <div class="stat-label">Major Projects</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-number" data-target="6">0</div>
-      <div class="stat-label">Programming Languages</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-number" data-target="1">0</div>
-      <div class="stat-label">Year at UoP</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-number" data-target="1">0</div>
-      <div class="stat-label">Conference Exhibit</div>
-    </div>
-  </div>
+        <div class="contact-form-wrapper">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name" />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com" />
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required
+                        placeholder="Project collaboration, internship, research opportunity..." />
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required
+                        placeholder="Tell me about your project or collaboration idea..."></textarea>
+                </div>
+                <div class="form-submit">
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </div>
+                <div class="form-status" id="formStatus"></div>
+            </form>
+        </div>
 
-  <!-- ==================== ABOUT ==================== -->
-  <section id="about" class="section reveal">
-    <h2 class="section-title">About Me</h2>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          Hello! I'm <strong>Korale Hewage Kavisha Rashmika Kalhara</strong>, a first-year
-          <strong>Computer Engineering</strong> undergraduate at the <strong>University of Peradeniya</strong>.
-          I am passionate about electronics, robotics, programming, and computer engineering, and I enjoy
-          building projects that combine creativity, technology, and problem-solving.
-        </p>
-        <p>
-          During my academic journey, I've worked on diverse projects ranging from
-          <strong>robotics and computer vision</strong> to <strong>low-level programming and 3D graphics engines</strong>.
-          I was part of <strong>Team Blackbot</strong> (Line Following Robot), <strong>Team Neurobot</strong>
-          (Autonomous Robot with Computer Vision), and contributed to building a <strong>3D graphics engine in C</strong>
-          and a <strong>CLI in ARM Assembly</strong>.
-        </p>
-        <p>
-          I also had the honor of representing the <strong>University of Peradeniya at Techno 2025</strong>
-          in BMICH with an <strong>Apollo Guidance Computer exhibit</strong>, showcasing innovative
-          historical and technical knowledge.
-        </p>
-        <p>
-          I'm proficient in <strong>Python, C, ARM Assembly, Arduino, Linux, and Git</strong>, with hands-on
-          experience in robotics simulation, embedded systems, and computer vision. I continuously strive to
-          learn new technologies and improve my problem-solving capabilities.
-        </p>
-        <div class="about-tags">
-          <span class="about-tag">Python</span>
-          <span class="about-tag">C</span>
-          <span class="about-tag">ARM Assembly</span>
-          <span class="about-tag">Arduino</span>
-          <span class="about-tag">Robotics</span>
-          <span class="about-tag">Computer Vision</span>
-          <span class="about-tag">Embedded Systems</span>
-          <span class="about-tag">Linux</span>
-          <span class="about-tag">Git</span>
-          <span class="about-tag">3D Graphics</span>
-          <span class="about-tag">Circuit Design</span>
-          <span class="about-tag">Webots Simulation</span>
+        <div class="socials">
+            <a href="https://linkedin.com/in/kavisha-kalhara" class="social-icon" target="_blank" rel="noopener"
+                title="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/kavishakalhara" class="social-icon" target="_blank" rel="noopener"
+                title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:kavisha@eng.pdn.ac.lk" class="social-icon" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://twitter.com/kavishakalhara" class="social-icon" target="_blank" rel="noopener"
+                title="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
         </div>
-      </div>
-      <div class="about-visual">
-        <div class="about-avatar">🎓</div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ==================== EDUCATION ==================== -->
-  <section id="education" class="section reveal">
-    <h2 class="section-title">Education &amp; Timeline</h2>
-    <p class="section-subtitle">My academic journey and key milestones at the University of Peradeniya</p>
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <p>&copy; 2025 Kavisha Rashmika Kalhara | Computer Engineering Undergraduate | University of Peradeniya, Sri
+            Lanka</p>
+        <p class="footer-sub">Specialising in Robotics, Embedded Systems &amp; Computer Vision</p>
+    </footer>
 
-    <div class="timeline">
-      <!-- 1 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">2024 – Present</div>
-          <h3>B.Sc. Engineering — Computer Engineering</h3>
-          <p>University of Peradeniya, Sri Lanka. Started as General Engineering (2024), specialised in Computer Engineering from Year 2. Focusing on Robotics, Embedded Systems &amp; Software Engineering.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 2 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">Year 1 – Semester 1 (2024)</div>
-          <h3>General Engineering Program</h3>
-          <p>Completed first semester covering fundamental courses across all engineering disciplines before specialisation.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 3 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">Semester 1 – 2024</div>
-          <h3>Line Following Robot — Team Blackbot</h3>
-          <p>EE1010 Module: Developed autonomous robot with Arduino, sensors, and circuit design.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 4 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">Semester 1 – 2024</div>
-          <h3>Pygame Zero Maze Game</h3>
-          <p>CO1010 Module: Created interactive maze game with Python, exploring game logic and user interaction.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 5 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">Semester 1 – 2024</div>
-          <h3>Autonomous Robot — Team Neurobot</h3>
-          <p>Computer-vision-based robot in Webots for obstacle detection and autonomous navigation.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 6 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">After Semester 1 Exams</div>
-          <h3>Selected to Computer Engineering</h3>
-          <p>Successfully selected to specialise in Computer Engineering based on first semester results.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 7 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">Semester 2 – 2025</div>
-          <h3>3D Graphics Engine in C</h3>
-          <p>CO1020 Module: Built from scratch with custom canvas, 3D math library, projection pipeline, lighting &amp; animations.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 8 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">Semester 2 – 2025</div>
-          <h3>CLI in ARM Assembly</h3>
-          <p>CO1020 Module: Command-line interface development using ARM Assembly for low-level programming experience.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 9 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">Semester 2 – 2025</div>
-          <h3>ENGEX — Engineering Exhibition</h3>
-          <p>Participated in ENGEX at the end of Semester 2, showcasing engineering projects and innovations.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-      <!-- 10 -->
-      <div class="timeline-item">
-        <div class="timeline-card">
-          <div class="timeline-date">2025</div>
-          <h3>Techno 2025 — BMICH</h3>
-          <p>Represented University of Peradeniya with Apollo Guidance Computer exhibit.</p>
-        </div>
-        <div class="timeline-dot"></div>
-      </div>
-    </div>
-  </section>
+    <!-- Scroll-to-top -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-  <!-- ==================== SKILLS ==================== -->
-  <section id="skills" class="section reveal">
-    <h2 class="section-title">Technical Skills</h2>
-    <p class="section-subtitle">Technologies and tools I work with</p>
-
-    <div class="skills-grid">
-      <!-- Programming Languages -->
-      <div class="skill-category">
-        <h3 class="skill-category-title">💻 Programming Languages</h3>
-        <div class="skill-row">
-          <div class="skill-header"><span>Python</span><span>90%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>C</span><span>85%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>ARM Assembly</span><span>75%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>Arduino (C/C++)</span><span>88%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
-        </div>
-      </div>
-
-      <!-- Robotics & Embedded -->
-      <div class="skill-category">
-        <h3 class="skill-category-title">🤖 Robotics &amp; Embedded</h3>
-        <div class="skill-row">
-          <div class="skill-header"><span>Robotics</span><span>85%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>Embedded Systems</span><span>80%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>Circuit Design</span><span>82%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>Sensor Integration</span><span>88%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
-        </div>
-      </div>
-
-      <!-- Tools & Platforms -->
-      <div class="skill-category">
-        <h3 class="skill-category-title">🔧 Tools &amp; Platforms</h3>
-        <div class="skill-row">
-          <div class="skill-header"><span>Linux</span><span>85%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>Git &amp; GitHub</span><span>87%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="87"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>Webots Simulation</span><span>80%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-header"><span>Computer Vision</span><span>75%</span></div>
-          <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== PROJECTS ==================== -->
-  <section id="projects" class="section reveal">
-    <h2 class="section-title">Featured Projects</h2>
-    <p class="section-subtitle">A selection of work from university modules and personal exploration</p>
-
-    <div class="projects-grid">
-      <!-- Project 1 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?w=800" alt="Blackbot Line Following Robot" loading="lazy" />
-          <div class="project-overlay">🔌 Featured Project</div>
-        </div>
-        <div class="project-body">
-          <h3>🤖 Blackbot — Line Following Robot</h3>
-          <p>Developed as part of Team Blackbot for EE1010 module. Autonomous robot using Arduino, IR sensors, and motor control for precise line tracking.</p>
-          <div class="project-tags">
-            <span class="ptag">Arduino</span>
-            <span class="ptag">C/C++</span>
-            <span class="ptag">IR Sensors</span>
-            <span class="ptag">Robotics</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">🔗 GitHub</a>
-            <a href="#" class="project-action">📄 Details</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 2 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800" alt="Neurobot Autonomous Robot" loading="lazy" />
-          <div class="project-overlay">🔌 Featured Project</div>
-        </div>
-        <div class="project-body">
-          <h3>🧠 Neurobot — Autonomous Robot</h3>
-          <p>Team Neurobot project: Autonomous robot with computer vision in Webots simulation for obstacle detection and autonomous navigation.</p>
-          <div class="project-tags">
-            <span class="ptag">Webots</span>
-            <span class="ptag">Computer Vision</span>
-            <span class="ptag">Python</span>
-            <span class="ptag">Autonomous Nav</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">🔗 GitHub</a>
-            <a href="#" class="project-action">📄 Details</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 3 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800" alt="3D Graphics Engine" loading="lazy" />
-          <div class="project-overlay">🔌 Featured Project</div>
-        </div>
-        <div class="project-body">
-          <h3>🎮 3D Graphics Engine in C</h3>
-          <p>CO1020 Module: Built a lightweight 3D graphics engine from scratch — custom canvas, 3D math library, projection pipeline, lighting, and animations.</p>
-          <div class="project-tags">
-            <span class="ptag">C</span>
-            <span class="ptag">3D Graphics</span>
-            <span class="ptag">Math Library</span>
-            <span class="ptag">Lighting</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">🔗 GitHub</a>
-            <a href="#" class="project-action">📄 Details</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 4 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=800" alt="ARM Assembly CLI" loading="lazy" />
-          <div class="project-overlay">🔌 Featured Project</div>
-        </div>
-        <div class="project-body">
-          <h3>⚙️ CLI in ARM Assembly</h3>
-          <p>CO1020 Module: Developed a command-line interface using ARM Assembly. Low-level programming, memory management, and computer architecture.</p>
-          <div class="project-tags">
-            <span class="ptag">ARM Assembly</span>
-            <span class="ptag">CLI</span>
-            <span class="ptag">Low-Level</span>
-            <span class="ptag">Architecture</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">🔗 GitHub</a>
-            <a href="#" class="project-action">📄 Details</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 5 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800" alt="Pygame Maze Game" loading="lazy" />
-          <div class="project-overlay">View Project</div>
-        </div>
-        <div class="project-body">
-          <h3>🎯 Pygame Zero Maze Game</h3>
-          <p>CO1010 Module: Interactive maze game using Pygame Zero — game logic, user interaction, sprite management, and Python game development.</p>
-          <div class="project-tags">
-            <span class="ptag">Python</span>
-            <span class="ptag">Pygame Zero</span>
-            <span class="ptag">Game Dev</span>
-            <span class="ptag">Logic</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">🔗 GitHub</a>
-            <a href="#" class="project-action">📄 Details</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 6 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800" alt="Apollo Guidance Computer" loading="lazy" />
-          <div class="project-overlay">View Exhibit</div>
-        </div>
-        <div class="project-body">
-          <h3>🚀 Apollo Guidance Computer Exhibit</h3>
-          <p>Represented University of Peradeniya at Techno 2025, BMICH. Showcased historical and technical knowledge of the Apollo Guidance Computer.</p>
-          <div class="project-tags">
-            <span class="ptag">Exhibition</span>
-            <span class="ptag">History</span>
-            <span class="ptag">Computing</span>
-            <span class="ptag">Presentation</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">📸 Gallery</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 7 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800" alt="Circuit Design Projects" loading="lazy" />
-          <div class="project-overlay">View Projects</div>
-        </div>
-        <div class="project-body">
-          <h3>⚡ Electronic Circuit Design</h3>
-          <p>Various circuit design projects including sensor interfaces, motor drivers, power supplies, and control systems for robotics applications.</p>
-          <div class="project-tags">
-            <span class="ptag">Circuit Design</span>
-            <span class="ptag">PCB</span>
-            <span class="ptag">Electronics</span>
-            <span class="ptag">Testing</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">📄 Portfolio</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 8 -->
-      <div class="project-card">
-        <div class="project-thumb">
-          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800" alt="Python Automation" loading="lazy" />
-          <div class="project-overlay">View Projects</div>
-        </div>
-        <div class="project-body">
-          <h3>🐍 Python Automation &amp; Tools</h3>
-          <p>Collection of automation scripts and utilities for data processing, system administration, and project management.</p>
-          <div class="project-tags">
-            <span class="ptag">Python</span>
-            <span class="ptag">Automation</span>
-            <span class="ptag">Scripts</span>
-            <span class="ptag">Tools</span>
-          </div>
-          <div class="project-actions">
-            <a href="#" class="project-action">🔗 GitHub</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CONTACT ==================== -->
-  <section id="contact" class="section reveal">
-    <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
-    <p class="contact-intro">
-      I'm always excited to connect with fellow students, mentors, researchers, and teams who share a passion
-      for robotics, embedded systems, computer vision, and technology. Whether it's a project collaboration,
-      research opportunity, internship, or just exchanging ideas — feel free to reach out!
-    </p>
-
-    <div class="contact-form-wrapper">
-      <form id="contactForm">
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required placeholder="Your name" />
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required placeholder="your.email@example.com" />
-        </div>
-        <div class="form-group">
-          <label for="subject">Subject</label>
-          <input type="text" id="subject" name="subject" required placeholder="Project collaboration, internship, research opportunity..." />
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" required placeholder="Tell me about your project or collaboration idea..."></textarea>
-        </div>
-        <div class="form-submit">
-          <button type="submit" class="btn btn-primary" id="submitBtn">
-            <i class="fas fa-paper-plane"></i> Send Message
-          </button>
-        </div>
-        <div class="form-status" id="formStatus"></div>
-      </form>
-    </div>
-
-    <div class="socials">
-      <a href="https://linkedin.com/in/kavisha-kalhara" class="social-icon" target="_blank" rel="noopener" title="LinkedIn">
-        <i class="fab fa-linkedin-in"></i>
-      </a>
-      <a href="https://github.com/kavishakalhara" class="social-icon" target="_blank" rel="noopener" title="GitHub">
-        <i class="fab fa-github"></i>
-      </a>
-      <a href="mailto:kavisha@eng.pdn.ac.lk" class="social-icon" title="Email">
-        <i class="fas fa-envelope"></i>
-      </a>
-      <a href="https://twitter.com/kavishakalhara" class="social-icon" target="_blank" rel="noopener" title="Twitter">
-        <i class="fab fa-twitter"></i>
-      </a>
-    </div>
-  </section>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="site-footer">
-    <p>&copy; 2025 Kavisha Rashmika Kalhara | Computer Engineering Undergraduate | University of Peradeniya, Sri Lanka</p>
-    <p class="footer-sub">Specialising in Robotics, Embedded Systems &amp; Computer Vision</p>
-  </footer>
-
-  <!-- Scroll-to-top -->
-  <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
-    <i class="fas fa-arrow-up"></i>
-  </button>
-
-  <!-- Main JavaScript -->
-  <script src="script.js"></script>
+    <!-- Modular JavaScript — one file per feature -->
+    <script src="js/main.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/typing.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/contact.js"></script>
 </body>
+
 </html>
